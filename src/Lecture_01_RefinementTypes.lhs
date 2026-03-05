@@ -7,7 +7,7 @@ In this course, we will learn the refinement type system
 of Liquid Haskell. 
 
 
-If you follow this course via a brouser, 
+If you follow this course via a browser, 
 you can just click the check button that exists on the code spinnets 
 to run Liquid Haskell on your file. 
 If you follow it on an editor, then compile the code using the Haskell compiler 
@@ -15,7 +15,7 @@ and turn on the `Liquid Haskell plugin`, but uncommenting the following line:
 
 \begin{code}
 
-{- OPTIONS_GHC -fplugin=LiquidHaskell #-}
+{-# OPTIONS_GHC -fplugin=LiquidHaskell #-}
 {-@ LIQUID "--no-termination" @-}
 module Lecture_01_RefinementTypes where
 
@@ -28,7 +28,7 @@ for example to check that division by zero is not possible.
 
 \begin{code}
 test :: Int -> Int
-test x = 42 `div` 2
+test x = 42 `div` x
 \end{code}
 
 If we call `div` with zero, directly or even indirectly via the `x` argument, 
@@ -803,7 +803,7 @@ type Array a = Int -> a
 arrayId :: Array Int 
 arrayId = undefined 
 
--- array0 returns zero, e.g., arrayId 3 = 0, arrayId 5 = 0
+-- array0 returns zero, e.g., array0 3 = 0, array0 5 = 0
 
 array0 :: Array Int 
 array0 = undefined 

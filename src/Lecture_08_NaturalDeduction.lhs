@@ -3,7 +3,7 @@ Natural Deduction
 
 
 \begin{code}
-{- OPTIONS_GHC -fplugin=LiquidHaskell #-}
+{-# OPTIONS_GHC -fplugin=LiquidHaskell #-}
 module Lecture_08_NaturalDeduction where
 
 {-@ LIQUID "--reflection" @-}
@@ -13,7 +13,7 @@ import Language.Haskell.Liquid.ProofCombinators
 import Prelude hiding ((++))
 \end{code}
 
-In a previous lecture we saw tha programs are proofs and we 
+In a previous lecture we saw that programs are proofs and we 
 proved a higher order property, 
 i.e., a property over functions, 
 that all increasing functions are monotonic.
@@ -300,7 +300,7 @@ So, disjunction is encoded by the either type.
 Consider the valid logical formula:
 $$ \textit{If } \phi \lor \text{ false,} \textit{ then }  \phi .$$
 
-In Liquid Haskell, it is encoded usint the below type specification:
+In Liquid Haskell, it is encoded using the below type specification:
 
 \begin{code}
 {-@ exOr :: ϕ:Bool -> Either {v:() | ϕ} {v:() | false }
@@ -486,7 +486,7 @@ It has two rules: _introduction_ and _elimination_:
     \Gamma \vdash e\ e_x : \phi_x [x / e_x]
   }$ | 
 
-**Existsential quantification** is encoded by the dependent pair type.
+**Existential quantification** is encoded by the dependent pair type.
 It has two rules: _introduction_ and _elimination_:
 
 | Rule | **Natural Deduction**    | **Type Checking**     |

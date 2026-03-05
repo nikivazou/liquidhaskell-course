@@ -3,7 +3,7 @@ Termination
 
 
 \begin{code}
-{- OPTIONS_GHC -fplugin=LiquidHaskell #-}
+{-# OPTIONS_GHC -fplugin=LiquidHaskell #-}
 module Lecture_04_Termination where
 
 import Prelude hiding (map, gcd, mod)

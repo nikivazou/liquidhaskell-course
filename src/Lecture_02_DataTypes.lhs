@@ -3,8 +3,8 @@ Data Types
 
 
 \begin{code}
-{- OPTIONS_GHC -fplugin=LiquidHaskell #-}
-{- LIQUID "--no-termination" @-}
+{-# OPTIONS_GHC -fplugin=LiquidHaskell #-}
+{-@ LIQUID "--no-termination" @-}
 module Lecture_02_DataTypes where
 
 import Data.List    (foldl')
@@ -175,7 +175,7 @@ oneElem = tail twoElems
 
 <summary>**Solution**</summary>
 
-<p> _The type provided before is strong enought 
+<p> _The type provided before is strong enough 
 because its postcondition state that the result list 
 has the same length as the input list minus one.
 This strong postcondition is not required to define 
@@ -263,7 +263,7 @@ listSum xs = go 0 0
 </details>
 
 **Question:** Write a variant of the above function that 
-computes the `absuluteSum` of the list, i.e., the sum of the absolute values of the elements.
+computes the `absoluteSum` of the list, i.e., the sum of the absolute values of the elements.
 
 \begin{code}
 {-@ absSum :: List Int -> Nat @-}
@@ -706,7 +706,7 @@ testPlus    = plus vec1 vec2
 **Hint:** Fold over the elements of the second vector, starting from the first. 
 At each iteration `(i,x)`: 
 if `i` is _element_ of the first vector, 
-_update_ the value of the first vectot, 
+_update_ the value of the first vector, 
 otherwise _extend_ a new element to the first vector.
 Now define these helper functions: 
 

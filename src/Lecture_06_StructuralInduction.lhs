@@ -3,7 +3,7 @@ Structural Induction
 
 
 \begin{code}
-{- OPTIONS_GHC -fplugin=LiquidHaskell #-}
+{-# OPTIONS_GHC -fplugin=LiquidHaskell #-}
 module Lecture_06_StructuralInduction where
 
 import Language.Haskell.Liquid.ProofCombinators
@@ -65,7 +65,7 @@ The proof goes by _structural induction_ on the list the list `xs`.
 - The _base case_ is when `xs` is `[]`, which goes by rewriting.
 - The _inductive case_ is when `xs` is `x:xs`, which goes by rewriting and the induction hypothesis.
 
-Note that Liquid Haskell checks both that both cases are defined (by totality) 
+Note that Liquid Haskell checks that both cases are defined (by totality) 
 and that the inductive call is well-founded (by termination).
 
 As before, `ple` can be used to automate the proof. 

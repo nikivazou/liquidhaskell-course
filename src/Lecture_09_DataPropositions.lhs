@@ -3,7 +3,7 @@ Data Propositions
 
 
 \begin{code}
-{- OPTIONS_GHC -fplugin=LiquidHaskell #-}
+{-# OPTIONS_GHC -fplugin=LiquidHaskell #-}
 {-# LANGUAGE GADTs                    #-}
 
 module Lecture_09_DataPropositions where
@@ -137,7 +137,7 @@ even1_false (E2 n p) = even1_false p
 Functions on Even Numbers
 -------------------------
 
-As a fist function on even numbers, let's define a function that
+As a first function on even numbers, let's define a function that
 takes a non zero, even number and returns its predecessor.
 That is, each even number, 
 other than `0`, can be written as `2 + n`, for some `n`.

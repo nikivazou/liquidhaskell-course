@@ -3,7 +3,7 @@ Programs are Proofs
 
 
 \begin{code}
-{- OPTIONS_GHC -fplugin=LiquidHaskell #-}
+{-# OPTIONS_GHC -fplugin=LiquidHaskell #-}
 module Lecture_05_ProofsPrograms where
 
 import Language.Haskell.Liquid.ProofCombinators
@@ -164,7 +164,7 @@ trivialThm _ = trivial *** QED
 
 <summary>**Solution**</summary>
 
-<p> _Anothing that the SMT knows, for example boolean or linear logic:_</p>
+<p> _Anything that the SMT knows, for example boolean or linear logic:_</p>
 
 ~~~~~{.spec}
 {-@ trivialThm :: () -> { false => false } @-}
@@ -246,7 +246,7 @@ It's type first checks that the first two arguments are equal
 and then returns the second, to keep working on the proof. 
 
 ~~~.{spec}
-(===) :: x:a -> y:{a| x = y}   -> {v:a | v = y }
+(===) :: x:a -> y:{a| x = y}   -> {v:a | v == y }
 (=<=) :: x:a -> y:{a | x <= y} -> {v:a | v == y} 
 (=>=) :: x:a -> y:{a | x >= y} -> {v:a | v == y}
 ~~~
@@ -590,7 +590,7 @@ we refine its type signature to:_</p>
 
 
 **Intrinsic vs Extrinsic Theorems:**
-Instrinsic theorems are the thereoms that are part of the type signature of the function.
+Instrinsic theorems are the theorems that are part of the type signature of the function.
 These theorems do not require explicit proofs, since the _definition_ 
 of the function is already a proof of the theorem.
 Extrinsic theorems are theorems that are not part of the type signature of the function, 

@@ -3,7 +3,7 @@ Sortedness  & Abstract Refinements
 
 
 \begin{code}
-{- OPTIONS_GHC -fplugin=LiquidHaskell #-}
+{-# OPTIONS_GHC -fplugin=LiquidHaskell #-}
 {-@ LIQUID "--no-termination" @-}
 module Lecture_03_Sortedness where
 
@@ -289,7 +289,7 @@ isort (x:xs) = insert x (isort xs)
 \end{code}
 
 **Question:** Let's also check if `isort` preserves the `len` of the list.
-(Where `len` is the buildin measure for Haskell's lists.)
+(Where `len` is the built-in measure for Haskell's lists.)
 
 <details>
 

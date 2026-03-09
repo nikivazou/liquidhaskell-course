@@ -3,7 +3,7 @@ Case Study: Map Reduce
 
 
 \begin{code}
-{- OPTIONS_GHC -fplugin=LiquidHaskell #-}
+{-# OPTIONS_GHC -fplugin=LiquidHaskell #-}
 module Lecture_07_CaseStudyMapReduce where
 
 {-@ LIQUID "--reflection" @-}
